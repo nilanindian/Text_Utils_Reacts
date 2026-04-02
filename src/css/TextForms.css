@@ -1,0 +1,25 @@
+.formcont{
+    margin: 5%;
+    width:70%;
+    justify-self: center;
+    margin-bottom: 0px;
+}
+.formbtn{
+    margin: 1%;
+    width:70%;
+    justify-self: center;
+    margin-bottom: 0px;
+}
+.chk{
+    margin: 1%;
+    float: right;
+}
+.fromtext{
+    display: inline-block;
+    height: 200px;
+    width: 49%;
+    margin: .5%;
+}
+#exampleInputEmail1,#exampleInputEmail2{
+    height: 200px;
+}
